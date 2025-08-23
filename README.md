@@ -15,7 +15,7 @@ Todo esto con una interfaz clara y amigable, desarrollada con **HTML**, **CSS** 
 
 ## 📸 Vista previa
 
-![Vista previa](assets/amigo-secreto.png)
+<img width="450" height="277" alt="amigo-secreto" src="https://github.com/user-attachments/assets/6d750f24-f61c-48bc-9c2e-5dd07d4e4423" />
 
 ---
 
@@ -26,4 +26,52 @@ Todo esto con una interfaz clara y amigable, desarrollada con **HTML**, **CSS** 
 - ✅ Mostrar dinámicamente la lista de amigos ingresados.
 - ✅ Realizar un sorteo aleatorio entre los nombres ingresados.
 - ✅ Mostrar el resultado del sorteo en pantalla.
+
+---
+
+## 🧑‍💻 Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## 📂 Estructura del proyecto
+amigo-secreto/
+├── index.html
+├── style.css
+├── app.js
+├── assets/
+│ └── amigo-secreto.png
+│ └── play_circle_outline.png
+└── README.md
+
+---
+
+## ▶️ Cómo usar
+
+1. **Clona este repositorio:**
+
+```bash
+git clone
+
+2. **Abre el archivo index.html en tu navegador**.
+3. **Escribe nombres en el campo de texto y haz clic en "Añadir".**
+4. **Cuando tengas al menos un nombre, haz clic en "Sortear amigo" para seleccionar uno al azar.**
+
+--
+
+## 📌 Recomendaciones
+
+•	Puedes usarlo para juegos, dinámicas de grupo o actividades escolares.
+•	Asegúrate de ingresar nombres únicos si no quieres repeticiones.
+________________________________________
+## 📃 Licencia
+Este proyecto está bajo la licencia MIT. Puedes usarlo libremente con fines personales o educativos.
+________________________________________
+🙌 Autor
+Desarrollado por Kevin Carlos Oré Jhong
+💼 GitHub: @Nivek1606
+
 
