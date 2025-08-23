@@ -38,14 +38,18 @@ Todo esto con una interfaz clara y amigable, desarrollada con **HTML**, **CSS** 
 ---
 
 ## 📂 Estructura del proyecto
+
+```
 amigo-secreto/
 ├── index.html
 ├── style.css
 ├── app.js
 ├── assets/
-│ └── amigo-secreto.png
-│ └── play_circle_outline.png
+│   ├── amigo-secreto.png
+│   └── play_circle_outline.png
 └── README.md
+```
+
 
 ---
 
@@ -53,14 +57,13 @@ amigo-secreto/
 
 1. **Clona este repositorio:**
 
-```bash
-git clone
+git clone https://github.com/Nivek1606/Desaf-o-Amigo-Secreto-Alura.git
 
 2. **Abre el archivo index.html en tu navegador**.
 3. **Escribe nombres en el campo de texto y haz clic en "Añadir".**
 4. **Cuando tengas al menos un nombre, haz clic en "Sortear amigo" para seleccionar uno al azar.**
 
---
+---
 
 ## 📌 Recomendaciones
 
